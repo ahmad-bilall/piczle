@@ -46,10 +46,12 @@
                         <div class="col-md-4">
 
                             <div class="border rounded p-3 bg-light text-center">
-
+                                <a href="{{ asset($puzzle->image) }}"
+                                   target="_blank"> 
                                 <img src="{{ asset($puzzle->image) }}"
                                      class="img-fluid rounded shadow-sm"
                                      style="max-height:300px;object-fit:cover;">
+                                </a>
 
                             </div>
 
@@ -154,9 +156,11 @@
 
                                     <div class="card-body p-2 text-center">
 
-                                        <img src="{{ asset($piece->piece_image) }}"
-                                             class="img-fluid rounded border mb-2"
-                                             style="height:140px;width:100%;object-fit:cover;">
+                                        <a href="{{ asset($piece->piece_image) }}" target="_blank">
+                                            <img src="{{ asset($piece->piece_image) }}"
+                                                 class="img-fluid rounded border mb-2"
+                                                 style="height:140px;width:100%;object-fit:cover;">
+                                        </a>
 
                                         <h6 class="mb-1">
 

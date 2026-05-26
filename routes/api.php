@@ -5,7 +5,7 @@ use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\api\SMSController;
 use App\Http\Controllers\api\AuthController;
 use App\Http\Controllers\api\UploadController;
-use App\Http\Controllers\Api\PuzzleApiController;
+use App\Http\Controllers\api\PuzzleApiController;
 
 Route::controller(PuzzleApiController::class)->group(function () {
 
